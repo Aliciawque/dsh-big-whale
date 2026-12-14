@@ -56,10 +56,10 @@
 
 ## 安装
 
-已测试 **DSH 0.2.1-rc.5**、**Node.js 22.17+**。请安装到已有的 Web 类型 profile；下面的 `web` 可替换为你的 profile 名称。
+已测试 **DSH 0.3.0-rc.1**、**Node.js 22.17+**。发布到 `dsh-big-whale@0.6.0-rc.8` 的版本仍声明 **DSH 0.2.1-rc.5**，在 DSH 0.3 上请安装本检出目录。请安装到已有的 Web 类型 profile；下面的 `web` 可替换为你的 profile 名称。
 
 ```sh
-dsh plugin --profile web add dsh-big-whale@0.6.0-rc.8
+dsh plugin --profile web add <本检出目录>
 dsh web
 ```
 

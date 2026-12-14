@@ -56,10 +56,10 @@ DeepSeek Harness 用のクジラ娘コンパニオンです。コードを書く
 
 ## インストール
 
-動作確認済み：**DSH 0.2.1-rc.5**、**Node.js 22.17+**。既存の Web 用 profile にインストールしてください。`web` は使用中の profile 名に置き換えられます。
+動作確認済み：**DSH 0.3.0-rc.1**、**Node.js 22.17+**。`dsh-big-whale@0.6.0-rc.8` までの公開版は **DSH 0.2.1-rc.5** を要求するため、DSH 0.3 ではこのチェックアウトをインストールしてください。既存の Web 用 profile にインストールします。`web` は使用中の profile 名に置き換えられます。
 
 ```sh
-dsh plugin --profile web add dsh-big-whale@0.6.0-rc.8
+dsh plugin --profile web add <このチェックアウト>
 dsh web
 ```
 

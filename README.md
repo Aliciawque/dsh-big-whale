@@ -56,10 +56,10 @@ Native renders from the released **0.6.0-rc.5** model. Click either image to ope
 
 ## Install
 
-Tested with **DSH 0.2.1-rc.5** and **Node.js 22.17+**. Use your existing Web-backed DSH profile; replace `web` with its name.
+Tested with **DSH 0.3.0-rc.1** and **Node.js 22.17+**. Registry releases through `dsh-big-whale@0.6.0-rc.8` still declare **DSH 0.2.1-rc.5**, so install this checkout on DSH 0.3. Use your existing Web-backed DSH profile; replace `web` with its name.
 
 ```sh
-dsh plugin --profile web add dsh-big-whale@0.6.0-rc.8
+dsh plugin --profile web add <path-to-this-checkout>
 dsh web
 ```
 
