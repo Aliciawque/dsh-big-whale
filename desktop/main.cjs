@@ -23,6 +23,8 @@ if(!app.requestSingleInstanceLock()){app.exit(23);}else{
   app.whenReady().then(async()=>{
     app.setAccessibilitySupportEnabled(true);
     window=new BrowserWindow({...virtualBounds(),title:'大鲸鱼 · 桌面伙伴',frame:false,transparent:true,backgroundColor:'#00000000',show:false,alwaysOnTop:true,skipTaskbar:true,hasShadow:false,resizable:false,movable:false,minimizable:false,maximizable:false,fullscreenable:false,thickFrame:false,webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true,backgroundThrottling:false,autoplayPolicy:'no-user-gesture-required'}});
+    // Windows clamps a window created larger than one monitor to that monitor, so size it again after creation.
+    window.setBounds(virtualBounds());
     window.setAlwaysOnTop(true,'pop-up-menu');window.setIgnoreMouseEvents(true,{forward:true});window.setMenu(null);
     window.webContents.setWindowOpenHandler(()=>({action:'deny'}));
     window.webContents.session.setPermissionRequestHandler((_contents,_permission,callback)=>callback(false));

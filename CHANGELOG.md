@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Support DSH 0.3.0-rc.1: declare `engines.dsh` `^0.3.0-rc.1` and register the `/whale-companion` route with explicit `auth: 'anonymous'`, as DSH 0.2.2-rc.2 and later require for credential-free routes loaded by the in-page iframe and the separate Electron window.
+- Install from the checkout on DSH 0.3; registry releases through 0.6.0-rc.8 still declare DSH 0.2.1-rc.5.
+- Size the Windows desktop window again after creation so it spans the virtual desktop when a secondary display sits left of the primary one; before this fix the whale could be positioned outside the window and stay invisible.
+
 ## 0.6.0-rc.8 — 2026-11-08
 
 - Add three event poses. Compaction holds the rice bowl and dips the head. Completion smiles and makes a peace sign in the maid outfit. Failure draws the arms inward and shows a small sweat drop.
